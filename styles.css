@@ -1,0 +1,175 @@
+* {
+    font-family: "Noto Sans", sans-serif;
+}
+
+.logo {
+
+    width: 80px;
+    display: block;
+    margin-left: auto;
+    /* empurra a logo para a direita */
+    margin-right: 0;
+    position: absolute;
+    
+}
+
+
+
+
+
+body {
+    margin: 0;
+    padding: 20px 160px;
+    background-color: #2fbff8;
+    color: rgb(255, 255, 255);
+    height: 100vh;
+    font-family: "Noto Sans", sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    /* esconde o que esta sobrando */
+}
+
+
+body::before {
+
+    content: '';
+    background: #3a3a3a;
+    width: 150%;
+    height: 150%;
+    position: absolute;
+    top: 0px;
+    right: 150px;
+    transform: rotate(-70deg);
+
+}
+
+
+body::after {
+
+    content: 'nike';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(112, 112, 112);
+    font-size: 250px;
+    font-weight: 600;
+    opacity: 0.5;
+
+
+}
+
+
+
+h4 {
+
+    font-size: 20px;
+
+}
+
+
+h1 {
+
+    font-size: 60px;
+    margin-bottom: 10px;
+
+}
+
+
+p {
+
+    font-size: 16px;
+    margin-bottom: 10px;
+
+}
+
+.botao-carrinho {
+
+    background: #e0e5e7;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 16px;
+    color: black;
+    cursor: pointer;
+    transition: 0.5s;
+    display: flex;
+    width: 180px;
+    margin-top: 30px;
+    filter: drop-shadow(2px 7px 6px #000000);
+
+
+}
+
+.botao-carrinho:hover {
+
+    opacity: 0.7;
+    /* transparencia */
+
+}
+
+.imagem-tenis {
+    width: 550px;
+    transform: rotate(-25deg);
+    filter: drop-shadow(30px 45px 40px #161616);
+    transition: 1s;
+    margin-top: 100px;
+
+}
+
+
+.caixa-principal {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 80%;
+    position: relative;
+    z-index: 1;
+    margin-top: 20px;
+
+}
+
+.caixa-texto {
+    max-width: 500px;
+    height: 100%;
+    margin-top: 20px;
+}
+
+.caixa-botoes {
+    z-index: 2;
+    position: relative;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+}
+
+.botoes {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    filter: drop-shadow(2px 7px 6px #000000);
+}
+
+.botoes:hover {
+    opacity: 0.5;
+   
+}
+
+.botoes:active {
+    opacity: 0.6;
+}
+
+
+.verde {
+    background: #e0e0e0;
+}
+
+.azul {
+    background: #58cced;
+}
+
+.rosa {
+    background: #f55a7e;
+}
